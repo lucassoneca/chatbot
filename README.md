@@ -2,6 +2,10 @@
 
 Atendente virtual por regras. Responde dúvidas, consulta pagamentos e mostra, ao lado da conversa, por que escolheu cada resposta.
 
+**[Conversar com o chatbot](https://lucas-chatbot-atendimento.onrender.com)** · [Documentação da API](https://lucas-chatbot-atendimento.onrender.com/api/docs)
+
+A hospedagem é gratuita: a primeira abertura pode levar cerca de 1 minuto. Os dados voltam ao exemplo inicial quando o projeto reinicia.
+
 A primeira versão testava uma API não oficial do WhatsApp. Ela saiu do projeto, porque a Meta bloqueia números que usam esse tipo de API. A conversa agora acontece na própria página. Não usa inteligência artificial: as respostas vêm de palavras-chave, e todos os dados são fictícios.
 
 ![Conversa e o motivo de cada resposta](docs/conversa.png)
